@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T11:35:38.521421Z",
-  "total_items": 24955,
+  "generated_at": "2026-11-29T11:46:33.155874Z",
+  "total_items": 24957,
   "components": 2831,
-  "templates": 22124,
-  "with_code": 24955,
+  "templates": 22126,
+  "with_code": 24957,
   "premium": 965,
   "featured": 7901,
-  "with_image": 24929,
+  "with_image": 24931,
   "top_tags": [
     [
       "Landing Page",
@@ -14,19 +14,19 @@
     ],
     [
       "Minimal",
-      13487
+      13488
     ],
     [
       "Clean",
-      13073
+      13075
     ],
     [
       "Brand",
-      12019
+      12020
     ],
     [
       "Technology",
-      11663
+      11665
     ],
     [
       "Large Type",
@@ -34,15 +34,15 @@
     ],
     [
       "Services",
-      9453
+      9454
     ],
     [
       "Dark",
-      8774
+      8775
     ],
     [
       "Gradient",
-      7527
+      7528
     ],
     [
       "Portfolio",
@@ -50,11 +50,11 @@
     ],
     [
       "Futuristic",
-      2663
+      2664
     ],
     [
       "Animated",
-      2300
+      2302
     ],
     [
       "tailwind",
@@ -142,7 +142,7 @@
     ],
     [
       "3D",
-      549
+      550
     ],
     [
       "cta",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1035062265
+  "total_code_chars": 1035248909
 }
