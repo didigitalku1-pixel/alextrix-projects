@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-30T13:19:31.469383Z",
-  "total_items": 24962,
+  "generated_at": "2026-12-01T20:47:45.353839Z",
+  "total_items": 24966,
   "components": 2831,
-  "templates": 22131,
-  "with_code": 24962,
+  "templates": 22135,
+  "with_code": 24966,
   "premium": 965,
   "featured": 7901,
-  "with_image": 24936,
+  "with_image": 24940,
   "top_tags": [
     [
       "Landing Page",
-      16220
+      16222
     ],
     [
       "Minimal",
-      13491
+      13493
     ],
     [
       "Clean",
-      13077
+      13080
     ],
     [
       "Brand",
@@ -26,7 +26,7 @@
     ],
     [
       "Technology",
-      11668
+      11670
     ],
     [
       "Large Type",
@@ -34,11 +34,11 @@
     ],
     [
       "Services",
-      9456
+      9458
     ],
     [
       "Dark",
-      8777
+      8778
     ],
     [
       "Gradient",
@@ -50,11 +50,11 @@
     ],
     [
       "Futuristic",
-      2665
+      2666
     ],
     [
       "Animated",
-      2304
+      2306
     ],
     [
       "tailwind",
@@ -62,7 +62,7 @@
     ],
     [
       "Health",
-      1892
+      1893
     ],
     [
       "responsive",
@@ -142,7 +142,7 @@
     ],
     [
       "3D",
-      551
+      552
     ],
     [
       "cta",
@@ -202,12 +202,12 @@
     ],
     [
       "Style",
-      324
+      325
     ],
     [
       "dark",
       311
     ]
   ],
-  "total_code_chars": 1036692919
+  "total_code_chars": 1036923598
 }
