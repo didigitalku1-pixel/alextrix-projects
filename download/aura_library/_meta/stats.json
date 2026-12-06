@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T11:44:49.664195Z",
-  "total_items": 24973,
+  "generated_at": "2026-12-06T11:42:28.331884Z",
+  "total_items": 24975,
   "components": 2831,
-  "templates": 22142,
-  "with_code": 24973,
+  "templates": 22144,
+  "with_code": 24975,
   "premium": 965,
-  "featured": 7900,
-  "with_image": 24947,
+  "featured": 7901,
+  "with_image": 24948,
   "top_tags": [
     [
       "Landing Page",
@@ -14,7 +14,7 @@
     ],
     [
       "Minimal",
-      13495
+      13494
     ],
     [
       "Clean",
@@ -22,15 +22,15 @@
     ],
     [
       "Brand",
-      12021
+      12020
     ],
     [
       "Technology",
-      11679
+      11678
     ],
     [
       "Large Type",
-      9832
+      9831
     ],
     [
       "Services",
@@ -38,15 +38,15 @@
     ],
     [
       "Dark",
-      8783
+      8784
     ],
     [
       "Gradient",
-      7528
+      7529
     ],
     [
       "Portfolio",
-      3303
+      3304
     ],
     [
       "Futuristic",
@@ -82,11 +82,11 @@
     ],
     [
       "Tailwind CSS",
-      1395
+      1396
     ],
     [
       "Grid",
-      1360
+      1359
     ],
     [
       "Art & Design",
@@ -130,7 +130,7 @@
     ],
     [
       "Entertainment",
-      648
+      649
     ],
     [
       "Responsive Design",
@@ -158,7 +158,7 @@
     ],
     [
       "Responsive",
-      460
+      461
     ],
     [
       "Animation",
@@ -174,7 +174,7 @@
     ],
     [
       "dashboard",
-      413
+      412
     ],
     [
       "hero",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1037427388
+  "total_code_chars": 1037473923
 }
