@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-06T11:42:28.331884Z",
-  "total_items": 24975,
+  "generated_at": "2026-12-07T13:02:45.302312Z",
+  "total_items": 24987,
   "components": 2831,
-  "templates": 22144,
-  "with_code": 24975,
+  "templates": 22156,
+  "with_code": 24987,
   "premium": 965,
   "featured": 7901,
-  "with_image": 24948,
+  "with_image": 24960,
   "top_tags": [
     [
       "Landing Page",
-      16229
+      16237
     ],
     [
       "Minimal",
-      13494
+      13501
     ],
     [
       "Clean",
-      13088
+      13097
     ],
     [
       "Brand",
-      12020
+      12018
     ],
     [
       "Technology",
-      11678
+      11689
     ],
     [
       "Large Type",
-      9831
+      9830
     ],
     [
       "Services",
-      9466
+      9474
     ],
     [
       "Dark",
-      8784
+      8791
     ],
     [
       "Gradient",
-      7529
+      7527
     ],
     [
       "Portfolio",
-      3304
+      3306
     ],
     [
       "Futuristic",
-      2669
+      2672
     ],
     [
       "Animated",
-      2310
+      2316
     ],
     [
       "tailwind",
@@ -62,7 +62,7 @@
     ],
     [
       "Health",
-      1893
+      1892
     ],
     [
       "responsive",
@@ -74,11 +74,11 @@
     ],
     [
       "Business",
-      1544
+      1545
     ],
     [
       "SaaS",
-      1410
+      1411
     ],
     [
       "Tailwind CSS",
@@ -86,7 +86,7 @@
     ],
     [
       "Grid",
-      1359
+      1361
     ],
     [
       "Art & Design",
@@ -94,7 +94,7 @@
     ],
     [
       "E-commerce",
-      1255
+      1253
     ],
     [
       "Education",
@@ -114,11 +114,11 @@
     ],
     [
       "Colorful",
-      730
+      731
     ],
     [
       "Food",
-      714
+      715
     ],
     [
       "AI",
@@ -126,22 +126,22 @@
     ],
     [
       "Real Estate",
-      689
+      690
     ],
     [
       "Entertainment",
-      649
+      650
     ],
     [
       "Responsive Design",
       593
     ],
     [
-      "card",
-      552
+      "3D",
+      553
     ],
     [
-      "3D",
+      "card",
       552
     ],
     [
@@ -150,7 +150,7 @@
     ],
     [
       "Travel",
-      515
+      516
     ],
     [
       "Features",
@@ -174,7 +174,7 @@
     ],
     [
       "dashboard",
-      412
+      413
     ],
     [
       "hero",
@@ -198,7 +198,7 @@
     ],
     [
       "Analytics",
-      327
+      328
     ],
     [
       "Style",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1037473923
+  "total_code_chars": 1038089207
 }
