@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-12T17:58:30.001439Z",
-  "total_items": 25004,
+  "generated_at": "2026-12-13T17:21:27.297169Z",
+  "total_items": 25003,
   "components": 2831,
-  "templates": 22173,
-  "with_code": 25004,
-  "premium": 965,
-  "featured": 7901,
-  "with_image": 24977,
+  "templates": 22172,
+  "with_code": 25003,
+  "premium": 964,
+  "featured": 7900,
+  "with_image": 24976,
   "top_tags": [
     [
       "Landing Page",
-      16248
+      16247
     ],
     [
       "Minimal",
-      13513
+      13511
     ],
     [
       "Clean",
@@ -26,11 +26,11 @@
     ],
     [
       "Technology",
-      11699
+      11697
     ],
     [
       "Large Type",
-      9832
+      9831
     ],
     [
       "Services",
@@ -38,7 +38,7 @@
     ],
     [
       "Dark",
-      8795
+      8794
     ],
     [
       "Gradient",
@@ -46,7 +46,7 @@
     ],
     [
       "Portfolio",
-      3307
+      3306
     ],
     [
       "Futuristic",
@@ -54,7 +54,7 @@
     ],
     [
       "Animated",
-      2322
+      2320
     ],
     [
       "tailwind",
@@ -90,11 +90,11 @@
     ],
     [
       "Art & Design",
-      1320
+      1319
     ],
     [
       "E-commerce",
-      1256
+      1257
     ],
     [
       "Education",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1041252961
+  "total_code_chars": 1041127843
 }
