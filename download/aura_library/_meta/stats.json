@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:55:04.180850Z",
+  "generated_at": "2026-12-16T14:10:29.175372Z",
   "total_items": 25022,
   "components": 2831,
   "templates": 22191,
@@ -14,7 +14,7 @@
     ],
     [
       "Minimal",
-      13524
+      13523
     ],
     [
       "Clean",
@@ -22,7 +22,7 @@
     ],
     [
       "Brand",
-      12025
+      12024
     ],
     [
       "Technology",
@@ -30,7 +30,7 @@
     ],
     [
       "Large Type",
-      9835
+      9834
     ],
     [
       "Services",
@@ -42,7 +42,7 @@
     ],
     [
       "Gradient",
-      7530
+      7529
     ],
     [
       "Portfolio",
@@ -50,11 +50,11 @@
     ],
     [
       "Futuristic",
-      2678
+      2679
     ],
     [
       "Animated",
-      2327
+      2328
     ],
     [
       "tailwind",
@@ -62,7 +62,7 @@
     ],
     [
       "Health",
-      1895
+      1894
     ],
     [
       "responsive",
@@ -78,7 +78,7 @@
     ],
     [
       "SaaS",
-      1411
+      1410
     ],
     [
       "Tailwind CSS",
@@ -130,7 +130,7 @@
     ],
     [
       "Entertainment",
-      652
+      653
     ],
     [
       "Responsive Design",
@@ -138,7 +138,7 @@
     ],
     [
       "3D",
-      559
+      560
     ],
     [
       "card",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1044125357
+  "total_code_chars": 1044081198
 }
