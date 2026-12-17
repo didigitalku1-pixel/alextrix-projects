@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-16T14:10:29.175372Z",
-  "total_items": 25022,
+  "generated_at": "2026-12-17T09:34:54.905804Z",
+  "total_items": 25024,
   "components": 2831,
-  "templates": 22191,
-  "with_code": 25022,
+  "templates": 22193,
+  "with_code": 25024,
   "premium": 965,
   "featured": 7901,
-  "with_image": 24993,
+  "with_image": 24995,
   "top_tags": [
     [
       "Landing Page",
-      16259
+      16261
     ],
     [
       "Minimal",
-      13523
+      13524
     ],
     [
       "Clean",
-      13119
+      13121
     ],
     [
       "Brand",
-      12024
+      12026
     ],
     [
       "Technology",
-      11710
+      11712
     ],
     [
       "Large Type",
-      9834
+      9835
     ],
     [
       "Services",
@@ -38,11 +38,11 @@
     ],
     [
       "Dark",
-      8801
+      8803
     ],
     [
       "Gradient",
-      7529
+      7530
     ],
     [
       "Portfolio",
@@ -54,7 +54,7 @@
     ],
     [
       "Animated",
-      2328
+      2329
     ],
     [
       "tailwind",
@@ -62,7 +62,7 @@
     ],
     [
       "Health",
-      1894
+      1895
     ],
     [
       "responsive",
@@ -70,7 +70,7 @@
     ],
     [
       "Dashboard",
-      1622
+      1623
     ],
     [
       "Business",
@@ -78,7 +78,7 @@
     ],
     [
       "SaaS",
-      1410
+      1411
     ],
     [
       "Tailwind CSS",
@@ -86,7 +86,7 @@
     ],
     [
       "Grid",
-      1365
+      1366
     ],
     [
       "Art & Design",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1044081198
+  "total_code_chars": 1044309830
 }
