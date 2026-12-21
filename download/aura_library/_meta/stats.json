@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-20T09:14:25.953237Z",
-  "total_items": 25024,
+  "generated_at": "2026-12-21T10:22:43.877507Z",
+  "total_items": 25025,
   "components": 2831,
-  "templates": 22193,
-  "with_code": 25024,
+  "templates": 22194,
+  "with_code": 25025,
   "premium": 969,
   "featured": 7907,
-  "with_image": 24995,
+  "with_image": 24997,
   "top_tags": [
     [
       "Landing Page",
-      16262
+      16263
     ],
     [
       "Minimal",
-      13525
+      13526
     ],
     [
       "Clean",
-      13122
+      13124
     ],
     [
       "Brand",
-      12026
+      12027
     ],
     [
       "Technology",
-      11713
+      11715
     ],
     [
       "Large Type",
-      9834
+      9835
     ],
     [
       "Services",
-      9489
+      9490
     ],
     [
       "Dark",
@@ -42,11 +42,11 @@
     ],
     [
       "Gradient",
-      7530
+      7531
     ],
     [
       "Portfolio",
-      3313
+      3314
     ],
     [
       "Futuristic",
@@ -86,15 +86,15 @@
     ],
     [
       "Grid",
-      1366
+      1367
     ],
     [
       "Art & Design",
-      1322
+      1323
     ],
     [
       "E-commerce",
-      1258
+      1259
     ],
     [
       "Education",
@@ -202,12 +202,12 @@
     ],
     [
       "Style",
-      326
+      327
     ],
     [
       "dark",
       311
     ]
   ],
-  "total_code_chars": 1044373019
+  "total_code_chars": 1043994023
 }
