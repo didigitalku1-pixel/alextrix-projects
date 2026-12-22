@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-21T10:22:43.877507Z",
-  "total_items": 25025,
+  "generated_at": "2026-12-22T10:01:02.346535Z",
+  "total_items": 25034,
   "components": 2831,
-  "templates": 22194,
-  "with_code": 25025,
+  "templates": 22203,
+  "with_code": 25034,
   "premium": 969,
   "featured": 7907,
-  "with_image": 24997,
+  "with_image": 25006,
   "top_tags": [
     [
       "Landing Page",
-      16263
+      16265
     ],
     [
       "Minimal",
-      13526
+      13530
     ],
     [
       "Clean",
-      13124
+      13128
     ],
     [
       "Brand",
-      12027
+      12028
     ],
     [
       "Technology",
-      11715
+      11718
     ],
     [
       "Large Type",
@@ -34,7 +34,7 @@
     ],
     [
       "Services",
-      9490
+      9493
     ],
     [
       "Dark",
@@ -42,19 +42,19 @@
     ],
     [
       "Gradient",
-      7531
+      7530
     ],
     [
       "Portfolio",
-      3314
+      3316
     ],
     [
       "Futuristic",
-      2679
+      2678
     ],
     [
       "Animated",
-      2330
+      2331
     ],
     [
       "tailwind",
@@ -62,7 +62,7 @@
     ],
     [
       "Health",
-      1895
+      1894
     ],
     [
       "responsive",
@@ -86,7 +86,7 @@
     ],
     [
       "Grid",
-      1367
+      1369
     ],
     [
       "Art & Design",
@@ -94,7 +94,7 @@
     ],
     [
       "E-commerce",
-      1259
+      1260
     ],
     [
       "Education",
@@ -138,7 +138,7 @@
     ],
     [
       "3D",
-      560
+      562
     ],
     [
       "card",
@@ -170,7 +170,7 @@
     ],
     [
       "Fashion",
-      416
+      418
     ],
     [
       "dashboard",
@@ -202,12 +202,12 @@
     ],
     [
       "Style",
-      327
+      328
     ],
     [
       "dark",
       311
     ]
   ],
-  "total_code_chars": 1043994023
+  "total_code_chars": 1046348061
 }
