@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T10:03:34.327924Z",
-  "total_items": 25036,
+  "generated_at": "2026-12-25T10:09:51.902614Z",
+  "total_items": 25037,
   "components": 2831,
-  "templates": 22205,
-  "with_code": 25036,
-  "premium": 969,
-  "featured": 7907,
-  "with_image": 25008,
+  "templates": 22206,
+  "with_code": 25037,
+  "premium": 974,
+  "featured": 7919,
+  "with_image": 25011,
   "top_tags": [
     [
       "Landing Page",
@@ -14,11 +14,11 @@
     ],
     [
       "Minimal",
-      13532
+      13533
     ],
     [
       "Clean",
-      13129
+      13130
     ],
     [
       "Brand",
@@ -34,7 +34,7 @@
     ],
     [
       "Services",
-      9494
+      9495
     ],
     [
       "Dark",
@@ -62,7 +62,7 @@
     ],
     [
       "Health",
-      1895
+      1896
     ],
     [
       "responsive",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1046526110
+  "total_code_chars": 1046534044
 }
