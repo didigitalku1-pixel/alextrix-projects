@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T11:08:14.977845Z",
-  "total_items": 25038,
+  "generated_at": "2026-12-29T10:44:03.716214Z",
+  "total_items": 25041,
   "components": 2831,
-  "templates": 22207,
-  "with_code": 25038,
+  "templates": 22210,
+  "with_code": 25041,
   "premium": 974,
   "featured": 7919,
-  "with_image": 25012,
+  "with_image": 25015,
   "top_tags": [
     [
       "Landing Page",
-      16267
+      16269
     ],
     [
       "Minimal",
@@ -26,11 +26,11 @@
     ],
     [
       "Technology",
-      11720
+      11722
     ],
     [
       "Large Type",
-      9836
+      9837
     ],
     [
       "Services",
@@ -38,7 +38,7 @@
     ],
     [
       "Dark",
-      8806
+      8807
     ],
     [
       "Gradient",
@@ -50,11 +50,11 @@
     ],
     [
       "Futuristic",
-      2679
+      2680
     ],
     [
       "Animated",
-      2333
+      2334
     ],
     [
       "tailwind",
@@ -138,7 +138,7 @@
     ],
     [
       "3D",
-      563
+      564
     ],
     [
       "card",
@@ -150,7 +150,7 @@
     ],
     [
       "Travel",
-      516
+      517
     ],
     [
       "Features",
@@ -198,7 +198,7 @@
     ],
     [
       "Style",
-      330
+      331
     ],
     [
       "Analytics",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1046346831
+  "total_code_chars": 1047548327
 }
