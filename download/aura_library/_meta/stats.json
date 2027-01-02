@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T10:54:46.503125Z",
-  "total_items": 25043,
+  "generated_at": "2027-01-02T10:07:58.855677Z",
+  "total_items": 25042,
   "components": 2831,
-  "templates": 22212,
-  "with_code": 25043,
+  "templates": 22211,
+  "with_code": 25042,
   "premium": 974,
-  "featured": 7919,
-  "with_image": 25017,
+  "featured": 7918,
+  "with_image": 25016,
   "top_tags": [
     [
       "Landing Page",
-      16271
+      16272
     ],
     [
       "Minimal",
-      13536
+      13537
     ],
     [
       "Clean",
-      13134
+      13135
     ],
     [
       "Brand",
@@ -26,7 +26,7 @@
     ],
     [
       "Technology",
-      11724
+      11725
     ],
     [
       "Large Type",
@@ -34,7 +34,7 @@
     ],
     [
       "Services",
-      9496
+      9497
     ],
     [
       "Dark",
@@ -82,7 +82,7 @@
     ],
     [
       "Tailwind CSS",
-      1396
+      1395
     ],
     [
       "Grid",
@@ -209,5 +209,5 @@
       311
     ]
   ],
-  "total_code_chars": 1046668148
+  "total_code_chars": 1047253547
 }
